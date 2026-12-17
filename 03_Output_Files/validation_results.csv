@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+TEST-01,Normal synthetic input,"1 accepted row, 0 quarantined rows, sales amount 200","1 accepted, 0 quarantined, sales amount 200.0",PASS,Synthetic normal input test
+TEST-02,Missing input file,Missing file should raise FileNotFoundError,FileNotFoundError handled successfully,PASS,Missing file simulation
+TEST-03,Invalid date and missing price,"0 accepted rows, 2 quarantined rows","0 accepted, 2 quarantined",PASS,Synthetic constraint violation test

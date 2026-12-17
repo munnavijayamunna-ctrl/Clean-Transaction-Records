@@ -1,0 +1,5 @@
+Issue,Count_or_Status,Action_Taken
+Exact duplicate rows,25,Removed duplicate copies; kept first copy
+Invalid dates,12,Moved affected records to quarantine
+Missing unit prices,10,Moved affected records to quarantine
+Category labels,Checked,Trimmed spaces and standardized capitalization
